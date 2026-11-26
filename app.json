@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "BillBook",
+    "slug": "billbook",
+    "version": "1.0.0",
+    "scheme": "billbook",
+    "orientation": "portrait",
+    "platforms": ["android", "ios"],
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#064E3B"
+    },
+    "android": {
+      "package": "com.billbook.smartbilling",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#064E3B"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.billbook.smartbilling",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 168,
+          "backgroundColor": "#064E3B"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BillBook uses your selected image as your shop logo.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "Allow BillBook to save invoice images to your photo library.",
+          "granularPermissions": []
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
